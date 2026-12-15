@@ -1,0 +1,20 @@
+{
+  "name": "validx",
+  "package": "validx",
+  "version": "1.0.0",
+  "title": "مكتبة validx للغة APL",
+  "description": "مكتبة validx للغة APL. كلمات عربية للغة APL تلف حزمة validx.",
+  "entry": "validx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "validx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "validx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-validx"
+}
